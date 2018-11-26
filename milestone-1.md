@@ -5,4 +5,4 @@
 - wyświetlenie podstawowych wyników
 
 diagram klas
-![](https://github.com/ImIFilm/WebCrawler/blob/master/Project_Schema.jpg)
+![](https://github.com/ImIFilm/WebCrawler/blob/master/ProjectSchema.jpg)
