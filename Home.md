@@ -6,5 +6,7 @@ Spotkanie 14/11/2018:
   * pocięcie na zdania
 * projekt napisany w Gradle (zapoznanie się)
 
+![](https://github.com/ImIFilm/WebCrawler/blob/master/Project_Schema.jpg)
+
 
 
