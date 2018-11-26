@@ -4,4 +4,5 @@
 - możliwość zdefiniowania kilku takich "wzorców zdań"
 - wyświetlenie podstawowych wyników
 
--(przerzucenie do modelu query i dodanie result do modelu)
+diagram klas
+![](https://github.com/ImIFilm/WebCrawler/blob/master/Project_Schema.jpg)
