@@ -25,3 +25,4 @@ ma t wyglądać mniej więcej tak:
 * dodać możliwość różnych stron
 * ogarnąć to, żeby nie ściąg 10 razy tej samej strony
 * crawler będzie trzymał listy
+* zmienić stronę na wiki o tym jak działa Crawler
