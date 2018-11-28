@@ -26,3 +26,6 @@ ma t wyglądać mniej więcej tak:
 * ogarnąć to, żeby nie ściąg 10 razy tej samej strony
 * crawler będzie trzymał listy
 * zmienić stronę na wiki o tym jak działa Crawler
+
+wątpliwości:
+* czy znajdowanie linków i parsowanie strony to powinny być dwie klasy, czy jedna jako funkcjonalność parsingu
