@@ -6,8 +6,6 @@
 * poukładanie wszystkiego
 
 
-**zadanie: przearanżować diagram klas**
-
 ### problem RegexCreatora:
 można szukać zdań, które zawierają sentencePattern i tych, które zawierają forbiddenWords i potem wybrać tylko to, co spełnia warunek pierwszy, ale nie spełnia drugiego. Rozwiązanie problemu może być pewnym ułatwieniem, ale jest opcjonalne
 
@@ -23,6 +21,7 @@ ma t wyglądać mniej więcej tak:
 
 ### Zadanie domowe:
 * refactroring wedle tego co na górze
+* zmienić diagram klas
 * dodać możliwość różnych stron
 * ogarnąć to, żeby nie ściąg 10 razy tej samej strony
 * crawler będzie trzymał listy
