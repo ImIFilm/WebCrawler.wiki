@@ -15,3 +15,12 @@ i przez to Formatter słuzy nam tylko do dzielenia na zdania. Dostaje stringa.
 A Parser dostaje URLa i zwraca arraylistę tekstów
 
 lepiej zrobić fasadę, która będzie miała pod sobą: Parser (daje mu URLa, a on ściąga i zwraca stronę), Formatter (kroi stronę na zdania i je zwraca np. w formie arrayListy) i Pattern (który decyduje czy w zdaniu jest pattern, a on swoją drogą jeszcze robi koniunkcję warunków żeby jedno było spełnione i drugie żeby na pewno nie)
+
+ma t wyglądać mniej więcej tak:
+![](https://github.com/ImIFilm/WebCrawler/blob/master/fasada.jpg)
+
+### Zadanie domowe:
+* refactroring wedle tego co na górze
+* dodać możliwość różnych stron
+* ogarnąć to, żeby nie ściąg 10 razy tej samej strony
+* crawler będzie trzymał listy
