@@ -4,6 +4,8 @@
 * poszukanie pasujących
 * poszukanie linków
 * poukładanie wszystkiego
+
+
 **zadanie: przearanżować diagram klas**
 
 ### problem RegexCreatora:
