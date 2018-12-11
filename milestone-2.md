@@ -29,3 +29,6 @@ ma t wyglądać mniej więcej tak:
 
 wątpliwości:
 * czy znajdowanie linków i parsowanie strony to powinny być dwie klasy, czy jedna jako funkcjonalność parsingu
+
+Aktualny diagram klas:
+![](https://github.com/ImIFilm/WebCrawler/blob/master/ProjectSchema2_validator.jpg)
