@@ -8,9 +8,10 @@
 * słowa rozdzielamy znakami interpunkcyjnymi lub spacjami
 * jedyny akceptowany znak specjalny to *, oznaczająca że w tym miejscu może się znaleźć dokładnie jedno dowolne słowo
 
-### słowa niedozwolone (forbidden words)
-* akceptujemy pojedyncze słowa, rozdzielone znakami interpunkcyjnymi lub spacjami
-* nie akceptujemy żadnych znaków specjalnych
+### słowa niedozwolone (forbidden pattern)
+* akceptujemy wszystko jako sekwencję słów
+* słowa rozdzielamy znakami interpunkcyjnymi lub spacjami
+* jedyny akceptowany znak specjalny to *, oznaczająca że w tym miejscu może się znaleźć dokładnie jedno dowolne słowo
 
 ### głębokość (deep)
 * oznacza jak głęboko (w sensie wywołań linków) możemy przejść ze strony podanej jako URL
