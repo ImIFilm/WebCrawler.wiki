@@ -9,6 +9,7 @@
 * warto odświeżać GUI nie ciągle, ale co jakiś czas - czy mamy dobrze?
 * warto zrobić [mocka](https://pl.wikipedia.org/wiki/Atrapa_obiektu) na _HtmlParser_ i tak jakby udawać, że już coś mamy
 * w _HtmlParserze_ _findLinksInHtml_ jest niepotrzebnie tworzona nowa pusta lista (lepiej utworzyć ją w konstruktorze?) - to nie problem, jeżeli catch jest pusty
+* zmienić nazwę _HtmlParser_ na _WebPage_ (?)
 
 ### dobre aspekty
 * struktura obiektowa dobrze reprezentuje GUI
