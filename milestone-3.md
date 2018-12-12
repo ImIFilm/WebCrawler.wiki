@@ -7,6 +7,8 @@
 * w _Crawlerze_ nie używajmy _tmp_ - to słaba nazwa
 * w _Crawlerze_ _evalQuery _ma problem jeśli znajdziemy tą samą stronę na innej głębokości 
 * warto odświeżać GUI nie ciągle, ale co jakiś czas - czy mamy dobrze?
+* warto zrobić [mocka](https://pl.wikipedia.org/wiki/Atrapa_obiektu) na _HtmlParser_ i tak jakby udawać, że już coś mamy
+* w _HtmlParserze_ _findLinksInHtml_ jest niepotrzebnie tworzona nowa pusta lista (lepiej utworzyć ją w konstruktorze?) - to nie problem, jeżeli catch jest pusty
 
 ### dobre aspekty
 * struktura obiektowa dobrze reprezentuje GUI
